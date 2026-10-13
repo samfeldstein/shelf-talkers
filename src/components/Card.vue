@@ -9,8 +9,6 @@ function updateCard(field, event) {
   // Get the updated content
   const content = event.target.innerText.trim();
 
-  console.log(`Field "${field}" updated to: "${content}"`);
-
   // Emit the change to parent
   emit('update', {
     id: props.id,

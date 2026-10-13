@@ -3,7 +3,6 @@ import { ref, reactive, nextTick } from "vue";
 import { useCards } from '@/composables/useCards'
 import Modal from "./Modal.vue";
 
-const { cards } = useCards()
 const { addCard } = useCards()
 
 const form = reactive({
