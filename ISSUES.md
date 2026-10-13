@@ -9,7 +9,7 @@ Known problems and small cleanups found during a review on 2026-10-13.
 - [ ] **Wide cards run off the printed page.** The print grid in [CardContainer.vue](src/components/CardContainer.vue) is always two columns, so any card wider than about 5.25 in. overflows a landscape letter page. Something like `repeat(auto-fill, var(--card-width))` would fit as many columns as the page allows.
 - [ ] **Google Fonts preconnects on every page load.** [Head.astro](src/components/Head.astro) preconnects to fonts.googleapis.com and fonts.gstatic.com even when no custom font is set. The help page's privacy note mentions Google Fonts, but the connection only needs to happen once someone enters a font.
 - [ ] **Saved settings wait for the Options button.** Card size, font sizes, logo height, and the custom font are applied by the `client:only` islands inside the Options modal, and the modal is `client:visible`. Until the Options button has been on screen, saved settings aren't applied to the page, so printing before the modal has loaded (for example, after scrolling past it on a phone) can use the default sizes. Apply saved settings on load, outside the modal, for example from a small `client:load` island or an inline script.
-- [ ] **Old email address.** The [help page](src/pages/help.astro) and [404 page](src/pages/404.astro) link to `samfeldstein@pm.me`. The other sites now use sam@samfeldstein.com.
+- [x] **Old email address.** The [help page](src/pages/help.astro) and [404 page](src/pages/404.astro) link to `samfeldstein@pm.me`. The other sites now use sam@samfeldstein.com.
 
 ## Cleanup
 
