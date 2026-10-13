@@ -23,7 +23,7 @@ Known problems and small cleanups found during a review on 2026-10-13.
   - `src/images/compshop-logo.svg`, which isn't used; the app loads the copy in `public/`
 - [ ] **No way to delete a single card.** The only option is "Clear Cards," which removes everything without asking for confirmation.
 - [ ] **Default branding.** The default logo and the preview card's attribution still reference Composition Shop. Decide whether they should stay as the defaults.
-- [ ] **Stale git remote.** The local `origin` still uses the old repo name, `samfeldstein/shelf-talker`. GitHub redirects it to `shelf-talkers`, so pushes work, but it's worth updating:
+- [x] **Stale git remote.** The local `origin` still uses the old repo name, `samfeldstein/shelf-talker`. GitHub redirects it to `shelf-talkers`, so pushes work, but it's worth updating:
 
   ```bash
   git remote set-url origin https://github.com/samfeldstein/shelf-talkers.git
